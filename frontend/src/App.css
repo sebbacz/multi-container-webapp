@@ -1,0 +1,136 @@
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #e0e7ff 0%, #f8fafc 100%);
+}
+
+.header {
+  background: #1976d2;
+  color: #fff;
+  padding: 1.5rem 0;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.container {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  padding: 2.5rem 2rem 2rem 2rem;
+}
+
+.sim-section {
+  margin-bottom: 2.5rem;
+}
+
+.sim-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.sim-controls select {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #b0b8d1;
+  font-size: 1rem;
+  background: #f4f6fb;
+  min-width: 160px;
+}
+
+.vs {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #1976d2;
+}
+
+.button {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s;
+  margin-left: 0.5rem;
+}
+.button:disabled {
+  background: #b0b8d1;
+  cursor: not-allowed;
+}
+.button:not(:disabled):hover {
+  background: #125ea2;
+}
+
+.winner {
+  margin-top: 1rem;
+  background: #e3fcec;
+  color: #137333;
+  border-left: 5px solid #34c759;
+  padding: 0.8rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1.15rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.error {
+  margin-top: 1rem;
+  background: #ffeaea;
+  color: #b00020;
+  border-left: 5px solid #ff5252;
+  padding: 0.8rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.boxers-table-wrap {
+  overflow-x: auto;
+}
+
+.boxers-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.boxers-table th, .boxers-table td {
+  padding: 0.8rem 1.2rem;
+  text-align: left;
+}
+
+.boxers-table th {
+  background: #1976d2;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.boxers-table tr:nth-child(even) {
+  background: #e0e7ff;
+}
+
+.boxers-table tr:hover {
+  background: #d1eaff;
+}
+
+.footer {
+  text-align: center;
+  color: #888;
+  font-size: 1rem;
+  margin: 2rem 0 1rem 0;
+}

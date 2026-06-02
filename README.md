@@ -61,7 +61,6 @@ It includes a Java backend, a React frontend, a PostgreSQL database, an Nginx re
 ### . Prerequisites
 
 - Docker & Docker Compose installed.
-- Domain name (e.g., `sebgon.duckdns.org`) 
 - Open ports 80 and 443 
 
 ### . Build and Run / 
@@ -74,7 +73,6 @@ docker copose-down
 
 ### 5. Access the Application
 
-- Frontend: https://sebgon.duckdns.org , 
 
 
 - Database: Internal only (`sebgon-db`)

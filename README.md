@@ -93,7 +93,6 @@ docker copose-down
 ---
 
 ### 1. User (Browser) → Nginx (Reverse Proxy)
-- The user accesses the app via [https://sebgon.duckdns.org](https://sebgon.duckdns.org).
 - All HTTP/HTTPS requests first go to the Nginx container.
 
 ### 2. Nginx → Frontend or Backend
